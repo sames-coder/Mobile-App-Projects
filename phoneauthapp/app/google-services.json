@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "961632961799",
+    "project_id": "phoneauthdemo-12715",
+    "storage_bucket": "phoneauthdemo-12715.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:961632961799:android:3858f1d8fd9e4e70caf1a2",
+        "android_client_info": {
+          "package_name": "com.example.phoneauthapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDX59y-bC_8xuTeuk_GVEFqdQscJ6ALNw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
